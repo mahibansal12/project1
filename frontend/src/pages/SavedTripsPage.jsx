@@ -240,6 +240,14 @@ const SavedTripsPage = () => {
 
             <div className="flex items-center gap-3">
               <Button
+                variant="outline"
+                onClick={() => navigate("/upcoming-trips")}
+                className="border-gray-200 text-gray-700 hover:bg-white/50 backdrop-blur-sm transition-all duration-300"
+              >
+                <Calendar className="w-4 h-4 mr-2" />
+                Upcoming Trips
+              </Button>
+              <Button
                 onClick={() => navigate("/plan")}
                 className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105"
               >
