@@ -1,3 +1,4 @@
+
 # 🍵 TravelTea
 
 TravelTea is a full-stack **AI travel planning app**. You can plan a trip two ways: a traditional step-by-step wizard (destinations → preferences → budget → generated itinerary), or a **conversational AI agent** that searches real places/flights/hotels/events, builds and edits a day-by-day itinerary, and walks you through a full (simulated) booking and payment — all backed by the same underlying data, so nothing you do in chat is a second, disconnected system from the manual planner.
@@ -392,3 +393,8 @@ Converting these into a real CI-run test suite (Vitest/Jest) is a known next ste
 ## License
 
 MIT.
+=======
+# project1
+This is my first project
+<br>
+Author-Mahi Bansal
